@@ -1,0 +1,5 @@
+State Code,County Code,Site Num,site,city,lat,lon,no2_ppb,complete,year,nearest_highway_m,nearest_route,aadt_within_500m,truck_aadt_within_500m
+53,33,30,Seattle-10th & Weller,Seattle,47.597222,-122.319722,14.560556,Y,2025,50,005,276000,11740
+53,33,57,SEATTLE - DUWAMISH,Seattle,47.55975,-122.338265,12.631923,Y,2025,83,099,51000,2116
+53,33,80,SEATTLE - BEACON HILL,Seattle,47.568236,-122.308628,9.280574,Y,2025,867,005,0,0
+53,53,24,Tacoma-S 36th St,Tacoma,47.22634,-122.46256,12.878663,Y,2025,35,005,214000,14018
